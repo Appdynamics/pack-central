@@ -27,11 +27,11 @@
          sudo tar -zxvf go-containerregistry.tar.gz -C /usr/local/bin/ crane 
 #     # Checkout code
      - name: Checkout branch
-       uses: actions/checkout@v3
+       uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3.7.0
      
      - name: Get changed files
        id: changed-files
-       uses: tj-actions/changed-files@v41
+       uses: tj-actions/changed-files@716b1e13042866565e00e85fd4ec490e186c4a2f # v41.0.1
     
 #     # Run Validations
      - name: Check Packs
